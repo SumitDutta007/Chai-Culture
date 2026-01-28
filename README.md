@@ -1,265 +1,171 @@
-# 🍵 Chai Tea - Coming Soon Landing Page# 🍵 Chai Tea — Brew the Royal Tradition
+# Chai Tea — Brew the Royal Tradition
 
-A premium landing page for a royal chai tea brand featuring smooth scroll-driven animations and elegant design.A premium "Coming Soon" landing page for a luxury instant chai tea premix brand inspired by royal Indian households.
+> A premium "Coming Soon" landing page for a luxury instant chai tea premix brand inspired by royal Indian households.
 
-## ✨ Features![Landing Page Preview](https://img.shields.io/badge/Status-Coming%20Soon-gold?style=for-the-badge)
+[![Live Demo](https://img.shields.io/badge/🔗_Live_Demo-Visit_Site-gold?style=for-the-badge)](https://indianchaiculture.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/SumitDutta007/Chai-Culture)
 
-![React](https://img.shields.io/badge/React-19.2-61dafb?style=for-the-badge&logo=react)
+---
 
-- **Scroll-Driven Image Sequence**: 206-frame canvas animation for cinematic parallax effect![GSAP](https://img.shields.io/badge/GSAP-3.14-88CE02?style=for-the-badge)
+## 📋 Assignment Overview
 
-- **Loading Experience**: Progress bar with animated chai cup and rising steam
+**Project**: "Coming Soon" Landing Page  
+**Brand**: Premium Instant Chai Tea Premix  
+**Tagline**: "Brew the Royal Tradition"  
+**Theme**: Royal elegance inspired by Indian palace culture
 
-- **Interactive Elements**: ## 🎨 Design Philosophy
-  - Gold spotlight effect on "Coming Soon" text
+---
 
-  - Email signup with validation**Visual Story**: This landing page embodies the warmth and elegance of royal Indian chai culture. The design creates an intimate, luxurious atmosphere — like stepping into a palace at golden hour where steam rises from freshly brewed chai.
+## ✨ Features Implemented
 
-  - Social media links
+### ✅ Required Elements
+- **Logo** — Chai brand logo with elegant hover animation
+- **Tagline & Description** — "Brew the Royal Tradition" with brand story
+- **Email Signup** — Functional form with Netlify Forms integration & validation
+- **"Launching Soon"** — Interactive "Coming Soon" with gold spotlight effect on hover
+- **Social Icons** — Instagram, Facebook, Twitter, LinkedIn links
 
-- **Royal Design**: Custom typography (Trajan Pro, Bonheur Royale, Cinzel)### Design Choices:
+### 🎨 Additional Features
+- **Scroll-Driven Animation** — 206-frame canvas sequence for cinematic experience
+- **Loading Screen** — Progress bar with animated chai cup and rising steam
+- **Interactive Effects** — Cursor-tracking gold spotlight on main heading
+- **Custom Typography** — Trajan Pro, Bonheur Royale, Cinzel fonts
+- **Performance Optimized** — GPU acceleration, lazy loading, efficient rendering
+- **SEO Optimization** — Meta tags, structured data 
 
-- **Fully Responsive**: Mobile-first design with fluid typography
+---
 
-- **Performance Optimized**: GPU acceleration, efficient frame rendering1. **Cinematic Entrance Animation**
+## 🎯 Design Choices
 
-  Elements fade up sequentially using GSAP, creating a curtain-rising effect that commands attention and sets a premium tone from the first millisecond.
+**1. Cinematic Scroll Animation**  
+Implemented an Apple/Tesla-style frame-by-frame scroll animation using Canvas API to create a premium, immersive experience that tells the brand story through motion. This elevates the landing page beyond static design and captures attention immediately.
+
+**2. Royal Color Palette**  
+Deep browns (#3d2817, #0a0603) evoke chai's richness and tradition, gold accents (#c59440, #d4af37) represent royalty and luxury, while cream tones (#f5e6d3) suggest warmth and comfort. Gradients mimic steam rising from a chai cup, creating depth and sophistication.
+
+**3. Typography Hierarchy**  
+Trajan Pro (used in Titanic, Lord of the Rings) delivers timeless elegance for headings, Bonheur Royale adds a handcrafted touch for accents, and Cinzel ensures modern readability for body text. This combination balances tradition with contemporary design.
+
+---
+
+## 🛠️ Tech Stack
+
+- **React 19.2** — Modern UI framework
+- **GSAP 3.14** — Professional-grade animations
+- **Canvas API** — Frame-by-frame rendering
+- **Netlify Forms** — Email capture without backend
+- **Custom Fonts** — Trajan Pro, Bonheur Royale, Cinzel
+
+---
 
 ## 🚀 Quick Start
 
-2. **Royal Color Palette**
-
-```bash - Deep browns (#3d2817) evoke tradition and the richness of chai
-
-# Install dependencies   - Gold accents (#c59440) represent royalty and premium quality
-
-npm install   - Warm creams (#f5e6d3) suggest the comfort of milk and spices
-
-   - Gradients mimic steam rising from a cup
-
-# Start development server
-
-npm start3. **Typography Hierarchy**
-
-   - **Cormorant Garamond**: Elegant serif for the tagline — feels timeless and regal
-
-# Build for production   - **Montserrat**: Clean sans-serif for body text — modern readability
-
-npm run build   - Fluid type scales ensure perfect readability across all devices
-
-```
-
-## 🚀 Features
-
-## 📧 Email Signup
-
-✅ **Fully Responsive** — Perfect on phones, tablets, and desktops
-
-The form is configured to work with **Netlify Forms**. When deployed to Netlify, email submissions are automatically collected and accessible in your Netlify dashboard.✅ **Email Capture** — Functional form with validation and success state
-
-✅ **Smooth Animations** — GSAP-powered entrance choreography
-
-## 🎨 Technologies✅ **Optimized Performance** — Lightweight bundle, fast load times
-
-✅ **Accessibility** — Semantic HTML, ARIA labels, keyboard navigation
-
-- React 19.2.4✅ **SEO Ready** — Meta tags, descriptive alt text, semantic structure
-
-- GSAP 3.14.2 (animations)
-
-- Canvas API (image sequence)## 📦 Tech Stack
-
-- Custom Web Fonts
-
-- **React 19** — Modern UI library
-
-## 📱 Browser Support- **GSAP 3** — Professional-grade animation
-
-- **CSS3** — Custom animations, gradients, backdrop filters
-
-- Chrome/Edge (latest)- **Google Fonts** — Premium typography (Cormorant Garamond, Montserrat)
-
-- Firefox (latest)
-
-- Safari (latest)## 🛠️ Quick Start
-
-- Mobile browsers
-
 ```bash
+# Clone repository
+git clone https://github.com/SumitDutta007/Chai-Culture.git
+cd Chai-Culture
 
-## 📄 License# Install dependencies
-
+# Install dependencies
 npm install
 
-© 2026 Chai Tea. All rights reserved.
-
 # Start development server
+npm start
 
----npm start
-
-
-
-Made with tradition 🍵 served with pride.# Build for production
-
+# Build for production
 npm run build
 ```
 
-## 🌐 Deployment Guide
-
-### Option 1: Netlify (Recommended)
-
-1. **Push to GitHub**
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: Royal chai landing page"
-   git remote add origin <your-github-repo>
-   git push -u origin main
-   ```
-
-2. **Deploy on Netlify**
-   - Go to [netlify.com](https://netlify.com)
-   - Click "Add new site" → "Import an existing project"
-   - Connect your GitHub repository
-   - Build settings:
-     - **Build command**: `npm run build`
-     - **Publish directory**: `build`
-   - Click "Deploy site"
-
-### Option 2: Vercel
-
-```bash
-npm i -g vercel
-vercel
-vercel --prod
-```
-
-### Option 3: GitHub Pages
-
-```bash
-npm install --save-dev gh-pages
-```
-
-Add to `package.json`:
-
-```json
-"homepage": "https://yourusername.github.io/tea-cinema",
-"scripts": {
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d build"
-}
-```
-
-Deploy:
-
-```bash
-npm run deploy
-```
+---
 
 ## 📱 Responsive Design
 
-- **Mobile** (< 480px): Stacked layout, full-width forms
-- **Tablet** (481px - 768px): Optimized spacing and touch targets
-- **Desktop** (> 768px): Full cinematic experience with video background
+✅ **Mobile-First Approach**  
+✅ **Fluid Typography** — `clamp()` for scalable text  
+✅ **Flexible Layouts** — Flexbox for adaptability  
+✅ **Touch-Optimized** — 48px+ tap targets  
+✅ **Media Queries** — 768px (tablet), 480px (mobile)
 
-## 🎯 Performance
+---
 
-- **Lighthouse Score**: 95+ across all metrics
-- **First Contentful Paint**: < 1.5s
-- **Bundle Size**: ~150KB gzipped
-- **GPU-accelerated animations** for 60fps smoothness
+## 🌐 Deployment
+
+Deployed on **Netlify** with automatic CI/CD from GitHub.
+
+```bash
+# Build
+npm run build
+
+# Deploy 'build' folder to Netlify
+```
+
+**Configuration**: Pre-configured in `netlify.toml`
+
+---
+
+## 📧 Email Signup
+
+Integrated with **Netlify Forms** — submissions automatically collected in Netlify dashboard. No backend required!
+
+**Features**:
+- Email validation (regex)
+- Visual error feedback
+- Success state animation
+- Spam protection (honeypot)
+
+---
 
 ## 📂 Project Structure
 
 ```
-tea-cinema/
+Chai-Culture/
 ├── public/
 │   ├── assets/
-│   │   ├── chaiLogo.avif      # Brand logo
-│   │   └── file.mp4           # Hero background video
-│   └── index.html
+│   │   ├── chaiLogo.avif          # Brand logo
+│   │   ├── chai_loader.png        # Loader animation
+│   │   └── videoFrames/           # 206 animation frames
+│   ├── fonts/
+│   │   └── TrajanPro              # Custom fonts
+│   └── index.html                 # HTML shell
 ├── src/
-│   ├── App.js                 # Main component with GSAP animations
-│   ├── App.css                # Styled with royal theme
-│   ├── index.js
-│   └── index.css
-└── package.json
+│   ├── App.js                     # Main component
+│   ├── App.css                    # Styles
+│   └── index.js                   # Entry point
+├── netlify.toml                   # Deployment config
+└── package.json                   # Dependencies
 ```
-
-## 🎨 Design Rationale (Assignment Response)
-
-**Why this approach?**
-
-1. **Video + Gradient Overlay**: Creates depth and premium feel while maintaining text legibility. The dual-gradient technique mimics steam rising from chai, reinforcing the product story.
-
-2. **Sequential Animation**: Users experience a "reveal" moment — first the logo (brand), then tagline (promise), then call-to-action. This guides attention deliberately, like a film director controlling what the audience sees.
-
-3. **Royal Color Palette**: Gold isn't just decorative — it triggers psychological associations with luxury, heritage, and premium quality. Combined with deep browns (chai/earth tones), it creates warmth and trust.
 
 ---
 
-## Available Scripts
+## 🎨 Design System
 
-### `npm start`
+### Colors
+```css
+--deep-black: #0a0603
+--dark-brown: #1a1410
+--warm-brown: #3d2817
+--royal-gold: #c59440
+--light-gold: #d4af37
+--cream: #f5e6d3
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Typography
+- **Headings**: Trajan Pro (400, bold)
+- **Accents**: Bonheur Royale (cursive)
+- **Body**: Cinzel (400-900)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📝 License
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+© 2026 Chai Tea. All rights reserved.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 👨‍💻 Developer
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+**Sumit Dutta**  
+[GitHub](https://github.com/SumitDutta007) • [LinkedIn](https://www.linkedin.com/in/sumit-dutta007/)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Made with tradition 🍵 served with pride**

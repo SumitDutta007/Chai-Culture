@@ -1,3 +1,13 @@
 # https://www.robotstxt.org/robotstxt.html
+# Chai Tea - Premium Instant Chai Tea Coming Soon
+
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://your-deployed-url.netlify.app/sitemap.xml

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://your-deployed-url.netlify.app/</loc>
+    <lastmod>2026-01-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://your-deployed-url.netlify.app/logo512.png</image:loc>
+      <image:title>Chai Tea Logo</image:title>
+      <image:caption>Premium instant chai tea premix inspired by royal Indian households</image:caption>
+    </image:image>
+  </url>
+</urlset>
